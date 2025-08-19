@@ -48,9 +48,9 @@
 
   <section id="lienhe">
     <h2>Liên hệ</h2>
-    <p><b>Hotline:</b> 0901 234 567</p>
-    <p><b>Email:</b> contact@hungmanh.com</p>
-    <p><b>Địa chỉ:</b> 123 Đường Logistics, Quận 7, TP.HCM</p>
+    <p><b>Hotline:</b> 0793091929 0975813666</p>
+    <p><b>Email:</b> luudinhminhdao@gmail.com</p>
+    <p><b>Địa chỉ:</b> Đường 39A, xã Liêu Xá, tỉnh Hưng Yên</p>
   </section>
 
   <footer>
